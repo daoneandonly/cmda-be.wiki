@@ -1,6 +1,8 @@
 # Welcome to my cmda-be wiki!
 
-Here I'll keep track of my progress following the BE course.
+In this wiki I'll keep track of my progress following the BE course, as it is the only subject I'm following in CMDA-PT.
 
-+ Templating engines
+## Here are the topics I've worked on:
+
+- Templating engines
 - Express
